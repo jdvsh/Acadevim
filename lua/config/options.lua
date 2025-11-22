@@ -1,4 +1,3 @@
-
 local options = {
   backup = false,                          -- creates a backup file
   clipboard = "unnamedplus",               -- allows neovim to access the system 
@@ -36,12 +35,3 @@ local options = {
   guifont = "monospace:h17",               -- the font used in graphical neovim applications
 }
 
-
-vim.opt.shortmess:append "c"
-
-for k, v in pairs(options) do
-  vim.opt[k] = v
-end
-
-vim.cmd "set whichwrap+=<,>,[,],h,l"
-vim.cmd [[set iskeyword+=-]]
